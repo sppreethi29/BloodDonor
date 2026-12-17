@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donor Directory</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#c62828">
+</head>
+
+<body>
+
+    <h1>Blood Donor Directory</h1>
+    <p>Find and register blood donors</p>
+
+    <div class="container">
+
+        <h2>Register Donor</h2>
+
+        <form id="donorForm">
+
+            <input type="text" id="name"
+                   placeholder="Enter donor name" required>
+
+            <select id="bloodGroup" required>
+                <option value="">Select Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+            </select>
+
+            <input type="tel" id="phone"
+                   placeholder="Enter phone number"
+                   pattern="[0-9]{10}" required>
+
+            <button type="submit">Add Donor</button>
+
+        </form>
+
+        <h2>Search Donors</h2>
+
+        <select id="searchGroup">
+            <option value="">All Blood Groups</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+
+        <h2>Donor List</h2>
+
+        <div id="donorList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
